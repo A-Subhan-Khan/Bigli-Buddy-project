@@ -1,0 +1,2174 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Bijli Buddy | Smart Electricity Companion</title>
+
+    <meta name="description" content="Bijli Buddy helps you manage electricity bills, track power outages, manage complaints and save electricity.">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- CSS FILE -->
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <!-- NAVBAR START -->
+
+    <header class="navbar">
+
+        <div class="nav-container">
+
+            <!-- LOGO -->
+
+            <a href="index.html" class="logo">
+
+                <div class="logo-icon">
+                    ⚡
+                </div>
+
+                <div class="logo-name">
+                    Bijli<span>Buddy</span>
+                </div>
+
+            </a>
+
+
+            <!-- NAVIGATION LINKS -->
+
+            <nav class="nav-menu" id="navMenu">
+
+                <a href="index.html" class="nav-link active">
+                    Home
+                </a>
+
+                <a href="bill-calculator.html" class="nav-link">
+                    Bill Calculator
+                </a>
+
+                <a href="load-shedding.html" class="nav-link">
+                    Load Shedding
+                </a>
+
+                <a href="complaints.html" class="nav-link">
+                    Complaints
+                </a>
+
+                <a href="energy-analytics.html" class="nav-link">
+                    Analytics
+                </a>
+
+                <a href="ai-assistant.html" class="nav-link">
+                    AI Assistant
+                </a>
+
+            </nav>
+
+
+            <!-- RIGHT SIDE BUTTONS -->
+
+            <div class="nav-actions">
+
+                <a href="saving-tips.html" class="get-started">
+                    Explore Now
+                    <span>↗</span>
+                </a>
+
+
+                <!-- MOBILE MENU -->
+
+                <button class="menu-toggle"
+                    id="menuToggle"
+                    aria-label="Open menu"
+                    aria-expanded="false">
+
+                    <span></span>
+                    <span></span>
+                    <span></span>
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </header>
+
+    <!-- NAVBAR END -->
+
+
+  
+<!-- ==============================
+     HERO SECTION START
+================================ -->
+
+<section class="hero">
+
+    <div class="hero-container">
+
+        <!-- LEFT CONTENT -->
+
+        <div class="hero-content">
+
+            <div class="hero-badge">
+                <span class="badge-dot"></span>
+                SMART ENERGY MANAGEMENT FOR PAKISTAN
+            </div>
+
+            <h1>
+                Take Control of
+                <span>Your Electricity.</span>
+            </h1>
+
+            <p class="hero-description">
+                Manage your electricity bills, stay informed about
+                power outages, track your energy usage and discover
+                smarter ways to save electricity — all in one place.
+            </p>
+
+
+            <!-- HERO BUTTONS -->
+
+            <div class="hero-buttons">
+
+                <a href="bill-calculator.html" class="primary-btn">
+                    Calculate Your Bill
+                    <span>↗</span>
+                </a>
+
+                <a href="ai-assistant.html" class="secondary-btn">
+                    <span class="play-icon">✦</span>
+                    Meet AI Assistant
+                </a>
+
+            </div>
+
+
+            <!-- TRUST INFORMATION -->
+
+            <div class="hero-trust">
+
+                <div class="trust-icon">
+                    ⚡
+                </div>
+
+                <div>
+                    <h4>One Platform. Multiple Solutions.</h4>
+                    <p>Smarter electricity management starts here.</p>
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- RIGHT IMAGE CONTENT -->
+
+        <div class="hero-visual">
+
+            <div class="hero-glow"></div>
+
+            <div class="hero-image-wrapper">
+
+                <img
+                    src="images/hero-energy.jpg"
+                    alt="Solar panels generating clean electricity"
+                    class="hero-image"
+                >
+
+                <div class="image-overlay"></div>
+
+                <div class="image-label">
+                    <span class="label-icon">⚡</span>
+                    <div>
+                        <h3>Powering A Better Future</h3>
+                        <p>Smart Energy. Smarter Living.</p>
+                    </div>
+                </div>
+
+            </div>
+
+
+            <!-- FLOATING CARD 1 -->
+
+            <div class="floating-card card-top">
+
+                <div class="floating-icon yellow-icon">
+                    ⚡
+                </div>
+
+                <div>
+                    <h4>Bill Management</h4>
+                    <p>Understand your electricity bills</p>
+                </div>
+
+            </div>
+
+
+            <!-- FLOATING CARD 2 -->
+
+            <div class="floating-card card-bottom">
+
+                <div class="floating-icon green-icon">
+                    ✓
+                </div>
+
+                <div>
+                    <h4>Energy Insights</h4>
+                    <p>Track your electricity usage</p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- BOTTOM LINE -->
+
+    <div class="hero-bottom-line"></div>
+
+</section>
+
+<!-- ==============================
+     HERO SECTION END
+================================ -->
+
+<!-- ==================================
+     STEP 3: ENERGY DASHBOARD START
+================================== -->
+
+<section class="energy-dashboard" id="energy-dashboard">
+
+    <div class="dashboard-container">
+
+        <!-- SECTION HEADING -->
+
+        <div class="dashboard-heading">
+
+            <div class="dashboard-eyebrow">
+                <span></span>
+                YOUR ENERGY AT A GLANCE
+            </div>
+
+            <h2>
+                Understand Your Power.
+                <span>Make Smarter Moves.</span>
+            </h2>
+
+            <p>
+                Get a clearer picture of your electricity consumption,
+                explore usage patterns and make better energy decisions.
+            </p>
+
+        </div>
+
+
+        <!-- DASHBOARD TOOLBAR -->
+
+        <div class="dashboard-toolbar">
+
+            <div class="data-status">
+                <span class="status-dot"></span>
+                ILLUSTRATIVE SAMPLE DATA
+            </div>
+
+            <div class="period-switch" aria-label="Select chart period">
+
+                <button class="period-btn active"
+                    type="button"
+                    data-period="week"
+                    aria-pressed="true">
+                    7 Days
+                </button>
+
+                <button class="period-btn"
+                    type="button"
+                    data-period="month"
+                    aria-pressed="false">
+                    30 Days
+                </button>
+
+                <button class="period-btn"
+                    type="button"
+                    data-period="year"
+                    aria-pressed="false">
+                    12 Months
+                </button>
+
+            </div>
+
+        </div>
+
+
+        <!-- STATISTICS CARDS -->
+
+        <div class="energy-stats">
+
+            <!-- CARD 1 -->
+
+            <div class="energy-stat-card">
+
+                <div class="stat-card-top">
+
+                    <div class="stat-icon electricity-icon">
+                        ⚡
+                    </div>
+
+                    <span class="stat-label">
+                        ENERGY USAGE
+                    </span>
+
+                </div>
+
+                <h3 id="usageValue">248 kWh</h3>
+
+                <p class="stat-description">
+                    Total consumption in selected period
+                </p>
+
+                <div class="stat-bottom">
+                    <span class="stat-indicator">↗</span>
+                    <span>Sample usage figures</span>
+                </div>
+
+            </div>
+
+
+            <!-- CARD 2 -->
+
+            <div class="energy-stat-card">
+
+                <div class="stat-card-top">
+
+                    <div class="stat-icon bill-icon">
+                        Rs
+                    </div>
+
+                    <span class="stat-label">
+                        BILL ESTIMATE
+                    </span>
+
+                </div>
+
+                <h3 id="costValue">Rs 8,420</h3>
+
+                <p class="stat-description">
+                    Illustrative estimated electricity cost
+                </p>
+
+                <div class="stat-bottom">
+                    <span class="stat-indicator">ⓘ</span>
+                    <span>Not an actual utility bill</span>
+                </div>
+
+            </div>
+
+
+            <!-- CARD 3 -->
+
+            <div class="energy-stat-card">
+
+                <div class="stat-card-top">
+
+                    <div class="stat-icon average-icon">
+                        ◷
+                    </div>
+
+                    <span class="stat-label">
+                        DAILY AVERAGE
+                    </span>
+
+                </div>
+
+                <h3 id="averageValue">35.4 kWh</h3>
+
+                <p class="stat-description">
+                    Average electricity usage per day
+                </p>
+
+                <div class="stat-bottom">
+                    <span class="stat-indicator">✦</span>
+                    <span>Based on sample readings</span>
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- MAIN DASHBOARD CONTENT -->
+
+        <div class="dashboard-content">
+
+
+            <!-- CONSUMPTION CHART -->
+
+            <div class="consumption-card">
+
+                <div class="chart-header">
+
+                    <div>
+
+                        <span class="chart-subtitle">
+                            CONSUMPTION OVERVIEW
+                        </span>
+
+                        <h3>Energy Consumption</h3>
+
+                        <p id="chartPeriod">
+                            Your sample usage during the last 7 days
+                        </p>
+
+                    </div>
+
+                    <div class="chart-icon">
+                        <span>⌁</span>
+                    </div>
+
+                </div>
+
+
+                <!-- CHART -->
+
+                <div class="chart-plot">
+
+                    <div class="chart-grid-lines"></div>
+
+                    <div class="chart-bars" id="energyChartBars">
+
+                        <!-- JavaScript will generate bars here -->
+
+                    </div>
+
+                </div>
+
+
+                <div class="chart-footer">
+
+                    <div class="chart-legend">
+                        <span class="legend-dot"></span>
+                        Electricity usage (kWh)
+                    </div>
+
+                    <span class="chart-note">
+                        Sample readings
+                    </span>
+
+                </div>
+
+            </div>
+
+
+            <!-- SMART INSIGHTS -->
+
+            <div class="energy-insight-card">
+
+                <div class="insight-top">
+
+                    <div class="insight-icon">
+                        ✦
+                    </div>
+
+                    <span>SMART ENERGY INSIGHTS</span>
+
+                </div>
+
+
+                <h3>
+                    Make Every Unit Count.
+                </h3>
+
+                <p id="insightText">
+                    Your sample usage shows variation across the week.
+                    Reviewing high-consumption days can help you identify
+                    opportunities to save electricity.
+                </p>
+
+
+                <div class="insight-divider"></div>
+
+
+                <div class="insight-tip">
+
+                    <div class="tip-icon">
+                        💡
+                    </div>
+
+                    <div>
+                        <h4>Smart Tip</h4>
+
+                        <p>
+                            Switch off appliances when they are not needed.
+                            Small habits can make a difference.
+                        </p>
+                    </div>
+
+                </div>
+
+
+                <a href="saving-tips.html" class="insight-link">
+                    Explore Saving Tips
+                    <span>↗</span>
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <!-- QUICK ACTIONS -->
+
+        <div class="dashboard-quick-actions">
+
+            <a href="bill-calculator.html"
+                class="quick-action-card">
+
+                <div class="quick-action-icon">
+                    ₹
+                </div>
+
+                <div class="quick-action-content">
+
+                    <h4>Calculate Your Bill</h4>
+
+                    <p>
+                        Estimate your electricity expenses.
+                    </p>
+
+                </div>
+
+                <span class="quick-arrow">↗</span>
+
+            </a>
+
+
+            <a href="load-shedding.html"
+                class="quick-action-card">
+
+                <div class="quick-action-icon outage-icon">
+                    ⚡
+                </div>
+
+                <div class="quick-action-content">
+
+                    <h4>Load Shedding Updates</h4>
+
+                    <p>
+                        Explore area-wise outage information.
+                    </p>
+
+                </div>
+
+                <span class="quick-arrow">↗</span>
+
+            </a>
+
+
+            <a href="ai-assistant.html"
+                class="quick-action-card">
+
+                <div class="quick-action-icon ai-icon">
+                    ✦
+                </div>
+
+                <div class="quick-action-content">
+
+                    <h4>Ask AI Assistant</h4>
+
+                    <p>
+                        Get help understanding your electricity usage.
+                    </p>
+
+                </div>
+
+                <span class="quick-arrow">↗</span>
+
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ==================================
+     STEP 3: ENERGY DASHBOARD END
+================================== -->
+
+
+<!-- ====================================
+     STEP 4 - SMART SERVICES SECTION
+==================================== -->
+
+<section class="services-section" id="services">
+
+    <div class="services-container">
+
+        <!-- SECTION HEADER -->
+
+        <div class="services-header">
+
+            <div class="services-heading-content">
+
+                <div class="services-eyebrow">
+                    <span></span>
+                    EVERYTHING YOU NEED
+                </div>
+
+                <h2>
+                    Powerful Tools.
+                    <span>Real Solutions.</span>
+                </h2>
+
+                <p>
+                    Explore smart electricity tools designed to
+                    simplify your daily energy challenges.
+                    Everything you need, all in one platform.
+                </p>
+
+            </div>
+
+
+            <div class="services-header-note">
+
+                <div class="services-note-icon">
+                    ✦
+                </div>
+
+                <div>
+                    <h4>Built for smarter living</h4>
+                    <p>Simple tools. Better decisions.</p>
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- SERVICES GRID -->
+
+        <div class="services-grid">
+
+
+            <!-- SERVICE 1: BILL CALCULATOR -->
+
+            <a href="bill-calculator.html"
+                class="service-card bill-service">
+
+                <div class="service-card-top">
+
+                    <div class="service-icon">
+                        Rs
+                    </div>
+
+                    <span class="service-tag">
+                        BILL PLANNING
+                    </span>
+
+                    <span class="service-arrow">↗</span>
+
+                </div>
+
+                <div class="service-decoration bill-decoration">
+                    ₹
+                </div>
+
+                <h3>Electricity Bill Calculator</h3>
+
+                <p>
+                    Estimate your electricity expenses by entering
+                    your consumed units and applicable billing details.
+                </p>
+
+                <div class="service-features">
+                    <span>● Unit-based calculation</span>
+                    <span>● Bill breakdown</span>
+                </div>
+
+                <div class="service-bottom">
+                    <span>Calculate Your Bill</span>
+                    <span class="service-bottom-arrow">→</span>
+                </div>
+
+            </a>
+
+
+            <!-- SERVICE 2: LOAD SHEDDING -->
+
+            <a href="load-shedding.html"
+                class="service-card outage-service">
+
+                <div class="service-card-top">
+
+                    <div class="service-icon">
+                        ⚡
+                    </div>
+
+                    <span class="service-tag">
+                        POWER UPDATES
+                    </span>
+
+                    <span class="service-arrow">↗</span>
+
+                </div>
+
+                <div class="service-decoration outage-decoration">
+                    ⚡
+                </div>
+
+                <h3>Load Shedding Tracker</h3>
+
+                <p>
+                    Explore electricity outage information for
+                    your selected area and check available schedules.
+                </p>
+
+                <div class="service-features">
+                    <span>● Area-based search</span>
+                    <span>● Outage schedule</span>
+                </div>
+
+                <div class="service-bottom">
+                    <span>Check Your Area</span>
+                    <span class="service-bottom-arrow">→</span>
+                </div>
+
+            </a>
+
+
+            <!-- SERVICE 3: COMPLAINT MANAGEMENT -->
+
+            <a href="complaints.html"
+                class="service-card complaint-service">
+
+                <div class="service-card-top">
+
+                    <div class="service-icon">
+                        ✎
+                    </div>
+
+                    <span class="service-tag">
+                        CUSTOMER SUPPORT
+                    </span>
+
+                    <span class="service-arrow">↗</span>
+
+                </div>
+
+                <div class="service-decoration complaint-decoration">
+                    ✎
+                </div>
+
+                <h3>Electricity Complaint Center</h3>
+
+                <p>
+                    Register your electricity-related complaints
+                    and keep track of their status in one place.
+                </p>
+
+                <div class="service-features">
+                    <span>● Complaint registration</span>
+                    <span>● Status tracking</span>
+                </div>
+
+                <div class="service-bottom">
+                    <span>Register Complaint</span>
+                    <span class="service-bottom-arrow">→</span>
+                </div>
+
+            </a>
+
+
+            <!-- SERVICE 4: ENERGY ANALYTICS -->
+
+            <a href="energy-analytics.html"
+                class="service-card analytics-service">
+
+                <div class="service-card-top">
+
+                    <div class="service-icon">
+                        ▥
+                    </div>
+
+                    <span class="service-tag">
+                        ENERGY INSIGHTS
+                    </span>
+
+                    <span class="service-arrow">↗</span>
+
+                </div>
+
+                <div class="service-decoration analytics-decoration">
+                    ▥
+                </div>
+
+                <h3>Energy Usage Analytics</h3>
+
+                <p>
+                    Understand your electricity consumption
+                    through visual reports and usage comparisons.
+                </p>
+
+                <div class="service-features">
+                    <span>● Usage reports</span>
+                    <span>● Monthly comparisons</span>
+                </div>
+
+                <div class="service-bottom">
+                    <span>Explore Analytics</span>
+                    <span class="service-bottom-arrow">→</span>
+                </div>
+
+            </a>
+
+
+            <!-- SERVICE 5: AI ASSISTANT -->
+
+            <a href="ai-assistant.html"
+                class="service-card ai-service">
+
+                <div class="service-card-top">
+
+                    <div class="service-icon">
+                        ✦
+                    </div>
+
+                    <span class="service-tag">
+                        SMART AI SUPPORT
+                    </span>
+
+                    <span class="service-arrow">↗</span>
+
+                </div>
+
+                <div class="service-decoration ai-decoration">
+                    ✦
+                </div>
+
+                <h3>AI Electricity Assistant</h3>
+
+                <p>
+                    Ask electricity-related questions and get
+                    helpful explanations, insights and guidance.
+                </p>
+
+                <div class="service-features">
+                    <span>● Intelligent assistance</span>
+                    <span>● Electricity guidance</span>
+                </div>
+
+                <div class="service-bottom">
+                    <span>Talk to AI Assistant</span>
+                    <span class="service-bottom-arrow">→</span>
+                </div>
+
+            </a>
+
+
+            <!-- SERVICE 6: SAVING GUIDE -->
+
+            <a href="saving-tips.html"
+                class="service-card saving-service">
+
+                <div class="service-card-top">
+
+                    <div class="service-icon">
+                        ♧
+                    </div>
+
+                    <span class="service-tag">
+                        SAVE ENERGY
+                    </span>
+
+                    <span class="service-arrow">↗</span>
+
+                </div>
+
+                <div class="service-decoration saving-decoration">
+                    ♧
+                </div>
+
+                <h3>Electricity Saving Guide</h3>
+
+                <p>
+                    Discover practical ways to manage household
+                    appliances and use electricity more efficiently.
+                </p>
+
+                <div class="service-features">
+                    <span>● Smart saving tips</span>
+                    <span>● Appliance guidance</span>
+                </div>
+
+                <div class="service-bottom">
+                    <span>Explore Saving Tips</span>
+                    <span class="service-bottom-arrow">→</span>
+                </div>
+
+            </a>
+
+        </div>
+
+
+        <!-- SERVICES BOTTOM INFORMATION -->
+
+        <div class="services-footer-note">
+
+            <div class="footer-note-left">
+
+                <span class="footer-note-icon">ⓘ</span>
+
+                <p>
+                    Some services require verified electricity
+                    data or external integrations to provide live information.
+                </p>
+
+            </div>
+
+            <a href="bill-calculator.html">
+                Start Exploring
+                <span>↗</span>
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ====================================
+     STEP 4 - SMART SERVICES END
+==================================== -->
+
+
+<!-- =====================================
+     STEP 5 - HOW IT WORKS SECTION
+===================================== -->
+
+<section class="how-it-works" id="how-it-works">
+
+    <div class="how-container">
+
+        <!-- SECTION HEADING -->
+
+        <div class="how-heading">
+
+            <div class="how-eyebrow">
+                <span></span>
+                SIMPLE. SMART. EFFECTIVE.
+            </div>
+
+            <h2>
+                How Bijli Buddy
+                <span>Works.</span>
+            </h2>
+
+            <p>
+                Getting control of your electricity usage
+                doesn't have to be complicated.
+                Just follow three simple steps.
+            </p>
+
+        </div>
+
+
+        <!-- MAIN CONTENT -->
+
+        <div class="how-content">
+
+
+            <!-- LEFT: THREE STEPS -->
+
+            <div class="how-steps">
+
+
+                <!-- STEP 1 -->
+
+                <div class="how-step">
+
+                    <div class="step-number">
+                        01
+                    </div>
+
+                    <div class="step-icon step-icon-one">
+                        ⌕
+                    </div>
+
+                    <div class="step-information">
+
+                        <span class="step-label">
+                            FIRST STEP
+                        </span>
+
+                        <h3>Choose Your Service</h3>
+
+                        <p>
+                            Select the service that matches
+                            your electricity problem.
+                            Explore our smart tools and features.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <!-- CONNECTOR -->
+
+                <div class="step-connector"></div>
+
+
+                <!-- STEP 2 -->
+
+                <div class="how-step">
+
+                    <div class="step-number">
+                        02
+                    </div>
+
+                    <div class="step-icon step-icon-two">
+                        ✎
+                    </div>
+
+                    <div class="step-information">
+
+                        <span class="step-label">
+                            SECOND STEP
+                        </span>
+
+                        <h3>Enter Your Information</h3>
+
+                        <p>
+                            Provide the required information
+                            such as electricity units,
+                            location or complaint details.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <!-- CONNECTOR -->
+
+                <div class="step-connector"></div>
+
+
+                <!-- STEP 3 -->
+
+                <div class="how-step">
+
+                    <div class="step-number">
+                        03
+                    </div>
+
+                    <div class="step-icon step-icon-three">
+                        ✦
+                    </div>
+
+                    <div class="step-information">
+
+                        <span class="step-label">
+                            FINAL STEP
+                        </span>
+
+                        <h3>Get Smart Results</h3>
+
+                        <p>
+                            Review your calculations,
+                            explore energy insights and
+                            discover practical solutions.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- RIGHT: WORKFLOW PREVIEW -->
+
+            <div class="workflow-preview">
+
+                <div class="workflow-header">
+
+                    <div>
+                        <span class="workflow-small-title">
+                            YOUR SMART WORKFLOW
+                        </span>
+
+                        <h3>
+                            Everything Connected.
+                        </h3>
+                    </div>
+
+                    <div class="workflow-status">
+                        <span></span>
+                        SMART TOOLS
+                    </div>
+
+                </div>
+
+
+                <!-- VISUAL WORKFLOW -->
+
+                <div class="workflow-visual">
+
+
+                    <!-- CENTER CIRCLE -->
+
+                    <div class="workflow-orbit orbit-one"></div>
+
+                    <div class="workflow-orbit orbit-two"></div>
+
+
+                    <!-- CENTER LOGO -->
+
+                    <div class="workflow-center">
+
+                        <span>⚡</span>
+
+                        <h4>BIJLI</h4>
+                        <p>BUDDY</p>
+
+                    </div>
+
+
+                    <!-- FLOATING NODE 1 -->
+
+                    <div class="workflow-node workflow-node-one">
+
+                        <span>₹</span>
+
+                        <div>
+                            <h5>Bill Calculator</h5>
+                            <p>Smart Calculation</p>
+                        </div>
+
+                    </div>
+
+
+                    <!-- FLOATING NODE 2 -->
+
+                    <div class="workflow-node workflow-node-two">
+
+                        <span>⚡</span>
+
+                        <div>
+                            <h5>Power Updates</h5>
+                            <p>Area Information</p>
+                        </div>
+
+                    </div>
+
+
+                    <!-- FLOATING NODE 3 -->
+
+                    <div class="workflow-node workflow-node-three">
+
+                        <span>✦</span>
+
+                        <div>
+                            <h5>AI Assistant</h5>
+                            <p>Smart Guidance</p>
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- WORKFLOW FOOTER -->
+
+                <div class="workflow-footer">
+
+                    <div class="workflow-footer-icon">
+                        ✓
+                    </div>
+
+                    <div>
+                        <h4>One Platform, Multiple Solutions</h4>
+
+                        <p>
+                            Your electricity management journey
+                            starts with Bijli Buddy.
+                        </p>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- BOTTOM CTA -->
+
+        <div class="how-bottom">
+
+            <div class="how-bottom-content">
+
+                <div class="how-bottom-icon">
+                    ⚡
+                </div>
+
+                <div>
+                    <h3>Ready to manage your electricity smarter?</h3>
+
+                    <p>
+                        Explore our tools and take your first step.
+                    </p>
+                </div>
+
+            </div>
+
+            <a href="#services" class="how-cta-button">
+                Explore Services
+                <span>↗</span>
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- =====================================
+     STEP 5 - HOW IT WORKS END
+===================================== -->
+
+
+<!-- =====================================
+     STEP 6 - AI ASSISTANT SECTION
+===================================== -->
+
+<section class="ai-preview-section" id="ai-preview">
+
+    <div class="ai-preview-container">
+
+        <!-- SECTION HEADER -->
+
+        <div class="ai-preview-heading">
+
+            <div class="ai-eyebrow">
+                <span></span>
+                MEET YOUR SMART ENERGY ASSISTANT
+            </div>
+
+            <h2>
+                Your Electricity Questions.
+                <span>Smarter Answers.</span>
+            </h2>
+
+            <p>
+                Get helpful guidance about electricity bills,
+                power outages, energy consumption and smarter
+                electricity-saving habits.
+            </p>
+
+        </div>
+
+
+        <!-- MAIN AI LAYOUT -->
+
+        <div class="ai-preview-content">
+
+
+            <!-- LEFT CONTENT -->
+
+            <div class="ai-intro">
+
+                <div class="ai-badge">
+                    <span>✦</span>
+                    SMART ELECTRICITY SUPPORT
+                </div>
+
+                <h3>
+                    Meet Your
+                    <span>Bijli Buddy.</span>
+                </h3>
+
+                <p class="ai-intro-description">
+                    Confused about your electricity bill?
+                    Want to understand your electricity usage?
+                    Need practical saving tips?
+
+                    Ask your question and explore helpful
+                    electricity guidance in one place.
+                </p>
+
+
+                <!-- AI BENEFITS -->
+
+                <div class="ai-benefits">
+
+                    <div class="ai-benefit">
+
+                        <span class="benefit-check">✓</span>
+
+                        <div>
+                            <h4>Bill Understanding</h4>
+                            <p>Learn about electricity units and bill estimates.</p>
+                        </div>
+
+                    </div>
+
+
+                    <div class="ai-benefit">
+
+                        <span class="benefit-check">✓</span>
+
+                        <div>
+                            <h4>Electricity Guidance</h4>
+                            <p>Get information about common power issues.</p>
+                        </div>
+
+                    </div>
+
+
+                    <div class="ai-benefit">
+
+                        <span class="benefit-check">✓</span>
+
+                        <div>
+                            <h4>Energy Saving Advice</h4>
+                            <p>Discover practical ways to manage energy.</p>
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- AI NOTE -->
+
+                <div class="ai-security-note">
+
+                    <span>ⓘ</span>
+
+                    <p>
+                        This is an interactive prototype.
+                        Answers are generated from built-in
+                        sample knowledge, not a live AI service.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <!-- RIGHT CHAT INTERFACE -->
+
+            <div class="ai-chat-card">
+
+                <!-- CHAT HEADER -->
+
+                <div class="ai-chat-header">
+
+                    <div class="ai-chat-brand">
+
+                        <div class="ai-chat-logo">
+                            ✦
+                        </div>
+
+                        <div>
+                            <h3>Bijli Buddy Assistant</h3>
+
+                            <p>
+                                <span class="chat-online-dot"></span>
+                                Interactive Demo
+                            </p>
+                        </div>
+
+                    </div>
+
+                    <span class="chat-demo-label">
+                        DEMO
+                    </span>
+
+                </div>
+
+
+                <!-- CHAT MESSAGES -->
+
+                <div class="ai-chat-messages"
+                    id="aiChatMessages"
+                    aria-live="polite"
+                    aria-label="Conversation">
+
+                    <!-- INITIAL ASSISTANT MESSAGE -->
+
+                    <div class="chat-message assistant-message">
+
+                        <div class="message-avatar">
+                            ✦
+                        </div>
+
+                        <div class="message-bubble">
+
+                            <span class="message-author">
+                                BIJLI BUDDY
+                            </span>
+
+                            <p>
+                                Assalam-o-Alaikum! Welcome to
+                                Bijli Buddy.
+
+                                <br><br>
+
+                                I can help you understand electricity
+                                bills, energy usage, load shedding
+                                information and saving tips.
+
+                                <br><br>
+
+                                What would you like to know today?
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- SUGGESTED QUESTIONS -->
+
+                <div class="ai-suggestions">
+
+                    <span class="suggestion-heading">
+                        TRY ASKING
+                    </span>
+
+                    <div class="suggestion-list">
+
+                        <button type="button"
+                            class="suggestion-btn"
+                            data-prompt="How can I understand my electricity bill?">
+                            How to understand my bill?
+                        </button>
+
+                        <button type="button"
+                            class="suggestion-btn"
+                            data-prompt="How can I save electricity at home?">
+                            How can I save electricity?
+                        </button>
+
+                        <button type="button"
+                            class="suggestion-btn"
+                            data-prompt="How can I register an electricity complaint?">
+                            How to register a complaint?
+                        </button>
+
+                        <button type="button"
+                            class="suggestion-btn"
+                            data-prompt="What is an electricity unit?">
+                            What is an electricity unit?
+                        </button>
+
+                    </div>
+
+                </div>
+
+
+                <!-- CHAT INPUT -->
+
+                <form class="ai-chat-form" id="aiChatForm">
+
+                    <input
+                        type="text"
+                        id="aiUserInput"
+                        placeholder="Ask your electricity question..."
+                        autocomplete="off"
+                        maxlength="300"
+                        aria-label="Enter your question"
+                        required
+                    >
+
+                    <button type="submit"
+                        class="ai-send-button"
+                        aria-label="Send message">
+
+                        <span>➤</span>
+
+                    </button>
+
+                </form>
+
+
+                <!-- CHAT FOOTER -->
+
+                <div class="ai-chat-footer">
+
+                    <span>✦ Powered by Bijli Buddy Demo Knowledge</span>
+
+                    <span>Prototype Version</span>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- BOTTOM INFORMATION -->
+
+        <div class="ai-preview-bottom">
+
+            <div class="ai-bottom-icon">
+                ⚡
+            </div>
+
+            <div>
+                <h3>Smarter Electricity Decisions Start Here.</h3>
+
+                <p>
+                    Explore our electricity tools for practical
+                    calculations, insights and guidance.
+                </p>
+            </div>
+
+            <a href="ai-assistant.html" class="ai-bottom-button">
+                Explore AI Assistant
+                <span>↗</span>
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- =====================================
+     STEP 6 - AI ASSISTANT END
+===================================== -->
+
+
+<!-- =====================================
+     STEP 7 - ELECTRICITY SAVING GUIDE
+===================================== -->
+
+<section class="saving-guide-section" id="saving-guide">
+
+    <div class="saving-guide-container">
+
+        <!-- SECTION HEADING -->
+
+        <div class="saving-guide-heading">
+
+            <div class="saving-guide-eyebrow">
+                <span></span>
+                SMALL HABITS. SMARTER ENERGY.
+            </div>
+
+            <h2>
+                Save Electricity.
+                <span>Live Smarter.</span>
+            </h2>
+
+            <p>
+                Discover practical ways to manage your household
+                appliances, understand energy usage and build
+                smarter electricity-saving habits.
+            </p>
+
+        </div>
+
+
+        <!-- SAVING GUIDE INTRO -->
+
+        <div class="saving-intro-banner">
+
+            <div class="saving-intro-icon">
+                ✦
+            </div>
+
+            <div class="saving-intro-text">
+
+                <h3>Every Watt Counts!</h3>
+
+                <p>
+                    Simple everyday decisions can help reduce
+                    unnecessary electricity consumption.
+                </p>
+
+            </div>
+
+            <div class="saving-intro-badge">
+                SMART ENERGY HABITS
+            </div>
+
+        </div>
+
+
+        <!-- SAVING TIPS GRID -->
+
+        <div class="saving-tips-grid">
+
+
+            <!-- CARD 1: AIR CONDITIONER -->
+
+            <article class="saving-tip-card ac-card">
+
+                <div class="saving-card-top">
+
+                    <div class="saving-card-icon">
+                        ❄
+                    </div>
+
+                    <span class="saving-card-tag">
+                        COOLING
+                    </span>
+
+                </div>
+
+                <div class="saving-card-decoration">
+                    ❄
+                </div>
+
+                <h3>Air Conditioner & Cooling</h3>
+
+                <p>
+                    Manage your cooling habits and avoid
+                    unnecessary energy consumption.
+                </p>
+
+                <div class="saving-card-details"
+                    id="acTips"
+                    hidden>
+
+                    <h4>Practical Tips</h4>
+
+                    <ul>
+                        <li>Keep doors and windows closed while cooling.</li>
+                        <li>Use a comfortable temperature setting.</li>
+                        <li>Clean or maintain filters according to the manufacturer’s guidance.</li>
+                        <li>Switch off cooling when the room is not in use.</li>
+                    </ul>
+
+                </div>
+
+                <button type="button"
+                    class="saving-tip-toggle"
+                    aria-expanded="false"
+                    aria-controls="acTips">
+
+                    <span class="saving-toggle-label">
+                        View Practical Tips
+                    </span>
+
+                    <span class="saving-toggle-arrow">↓</span>
+
+                </button>
+
+            </article>
+
+
+            <!-- CARD 2: REFRIGERATOR -->
+
+            <article class="saving-tip-card fridge-card">
+
+                <div class="saving-card-top">
+
+                    <div class="saving-card-icon">
+                        ▣
+                    </div>
+
+                    <span class="saving-card-tag">
+                        KITCHEN
+                    </span>
+
+                </div>
+
+                <div class="saving-card-decoration">
+                    ▣
+                </div>
+
+                <h3>Refrigerator Management</h3>
+
+                <p>
+                    Use your refrigerator efficiently with
+                    smart everyday kitchen habits.
+                </p>
+
+                <div class="saving-card-details"
+                    id="fridgeTips"
+                    hidden>
+
+                    <h4>Practical Tips</h4>
+
+                    <ul>
+                        <li>Avoid opening the refrigerator door unnecessarily.</li>
+                        <li>Make sure the door closes properly.</li>
+                        <li>Avoid overfilling it and blocking internal airflow.</li>
+                        <li>Follow the manufacturer's temperature recommendations.</li>
+                    </ul>
+
+                </div>
+
+                <button type="button"
+                    class="saving-tip-toggle"
+                    aria-expanded="false"
+                    aria-controls="fridgeTips">
+
+                    <span class="saving-toggle-label">
+                        View Practical Tips
+                    </span>
+
+                    <span class="saving-toggle-arrow">↓</span>
+
+                </button>
+
+            </article>
+
+
+            <!-- CARD 3: LIGHTING -->
+
+            <article class="saving-tip-card lighting-card">
+
+                <div class="saving-card-top">
+
+                    <div class="saving-card-icon">
+                        ☼
+                    </div>
+
+                    <span class="saving-card-tag">
+                        LIGHTING
+                    </span>
+
+                </div>
+
+                <div class="saving-card-decoration">
+                    ☼
+                </div>
+
+                <h3>Smart Lighting</h3>
+
+                <p>
+                    Make better lighting choices and
+                    avoid wasting electricity.
+                </p>
+
+                <div class="saving-card-details"
+                    id="lightingTips"
+                    hidden>
+
+                    <h4>Practical Tips</h4>
+
+                    <ul>
+                        <li>Choose energy-efficient LED bulbs.</li>
+                        <li>Use daylight whenever possible.</li>
+                        <li>Switch off lights in unused rooms.</li>
+                        <li>Choose appropriate lighting for each room.</li>
+                    </ul>
+
+                </div>
+
+                <button type="button"
+                    class="saving-tip-toggle"
+                    aria-expanded="false"
+                    aria-controls="lightingTips">
+
+                    <span class="saving-toggle-label">
+                        View Practical Tips
+                    </span>
+
+                    <span class="saving-toggle-arrow">↓</span>
+
+                </button>
+
+            </article>
+
+
+            <!-- CARD 4: APPLIANCES -->
+
+            <article class="saving-tip-card appliance-card">
+
+                <div class="saving-card-top">
+
+                    <div class="saving-card-icon">
+                        ⚡
+                    </div>
+
+                    <span class="saving-card-tag">
+                        APPLIANCES
+                    </span>
+
+                </div>
+
+                <div class="saving-card-decoration">
+                    ⚡
+                </div>
+
+                <h3>Appliances & Standby Power</h3>
+
+                <p>
+                    Manage the way you use electronic
+                    devices throughout the day.
+                </p>
+
+                <div class="saving-card-details"
+                    id="applianceTips"
+                    hidden>
+
+                    <h4>Practical Tips</h4>
+
+                    <ul>
+                        <li>Turn off devices when they are not needed.</li>
+                        <li>Choose energy-efficient appliances.</li>
+                        <li>Use eco modes when suitable.</li>
+                        <li>Follow manufacturer instructions for appliance use.</li>
+                    </ul>
+
+                </div>
+
+                <button type="button"
+                    class="saving-tip-toggle"
+                    aria-expanded="false"
+                    aria-controls="applianceTips">
+
+                    <span class="saving-toggle-label">
+                        View Practical Tips
+                    </span>
+
+                    <span class="saving-toggle-arrow">↓</span>
+
+                </button>
+
+            </article>
+
+
+        </div>
+
+
+        <!-- DAILY ENERGY HABITS -->
+
+        <div class="daily-habits-section">
+
+            <div class="daily-habits-heading">
+
+                <div>
+                    <span>YOUR DAILY CHECKLIST</span>
+
+                    <h3>Build Smarter Energy Habits.</h3>
+                </div>
+
+                <div class="habits-icon">
+                    ✓
+                </div>
+
+            </div>
+
+
+            <div class="daily-habits-grid">
+
+                <div class="daily-habit">
+                    <span>01</span>
+                    <p>Switch off unused lights.</p>
+                </div>
+
+                <div class="daily-habit">
+                    <span>02</span>
+                    <p>Avoid unnecessary cooling.</p>
+                </div>
+
+                <div class="daily-habit">
+                    <span>03</span>
+                    <p>Use energy-efficient lighting.</p>
+                </div>
+
+                <div class="daily-habit">
+                    <span>04</span>
+                    <p>Monitor your electricity usage.</p>
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- BOTTOM CALL TO ACTION -->
+
+        <div class="saving-guide-cta">
+
+            <div class="saving-cta-content">
+
+                <div class="saving-cta-icon">
+                    ⚡
+                </div>
+
+                <div>
+                    <h3>Want to understand your electricity usage?</h3>
+
+                    <p>
+                        Explore your energy dashboard and discover
+                        useful consumption insights.
+                    </p>
+                </div>
+
+            </div>
+
+            <a href="#energy-dashboard" class="saving-cta-button">
+                View Energy Dashboard
+                <span>↗</span>
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- =====================================
+     STEP 7 - ELECTRICITY SAVING GUIDE END
+===================================== -->
+
+
+<!-- =====================================
+     STEP 8 - PROFESSIONAL FOOTER
+===================================== -->
+
+<footer class="main-footer">
+
+    <div class="footer-container">
+
+        <!-- FOOTER MAIN CONTENT -->
+
+        <div class="footer-main">
+
+
+            <!-- BRAND COLUMN -->
+
+            <div class="footer-brand">
+
+                <a href="index.html" class="footer-brand-logo">
+
+                    <span class="footer-logo-icon">
+                        ⚡
+                    </span>
+
+                    <span class="footer-logo-text">
+                        Bijli<span>Buddy</span>
+                    </span>
+
+                </a>
+
+
+                <p class="footer-description">
+                    Your smart electricity companion.
+
+                    Manage electricity bills, explore energy
+                    insights and discover smarter ways to
+                    use electricity.
+                </p>
+
+
+                <div class="footer-brand-badge">
+                    <span></span>
+                    SMART ENERGY FOR EVERYONE
+                </div>
+
+            </div>
+
+
+            <!-- QUICK LINKS -->
+
+            <div class="footer-column">
+
+                <h3>Quick Links</h3>
+
+                <div class="footer-links">
+
+                    <a href="index.html">Home</a>
+
+                    <a href="#energy-dashboard">
+                        Energy Dashboard
+                    </a>
+
+                    <a href="#services">
+                        Our Services
+                    </a>
+
+                    <a href="#how-it-works">
+                        How It Works
+                    </a>
+
+                    <a href="#ai-preview">
+                        AI Assistant
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- OUR SERVICES -->
+
+            <div class="footer-column">
+
+                <h3>Our Services</h3>
+
+                <div class="footer-links">
+
+                    <a href="bill-calculator.html">
+                        Bill Calculator
+                    </a>
+
+                    <a href="load-shedding.html">
+                        Load Shedding
+                    </a>
+
+                    <a href="complaints.html">
+                        Complaints
+                    </a>
+
+                    <a href="energy-analytics.html">
+                        Energy Analytics
+                    </a>
+
+                    <a href="saving-tips.html">
+                        Saving Tips
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- SUPPORT COLUMN -->
+
+            <div class="footer-column">
+
+                <h3>Help & Support</h3>
+
+                <div class="footer-links">
+
+                    <a href="ai-assistant.html">
+                        Ask AI Assistant
+                    </a>
+
+                    <a href="complaints.html">
+                        Register Complaint
+                    </a>
+
+                    <a href="#saving-guide">
+                        Electricity Saving Guide
+                    </a>
+
+                    <a href="#how-it-works">
+                        Getting Started
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- FOOTER FEATURE BANNER -->
+
+        <div class="footer-feature-banner">
+
+            <div class="footer-feature-icon">
+                ✦
+            </div>
+
+            <div class="footer-feature-content">
+
+                <h3>Smarter Energy. Better Tomorrow.</h3>
+
+                <p>
+                    Take control of your electricity
+                    with Bijli Buddy.
+                </p>
+
+            </div>
+
+            <a href="#services" class="footer-explore-btn">
+                Explore Services
+                <span>↗</span>
+            </a>
+
+        </div>
+
+
+        <!-- FOOTER DISCLAIMER -->
+
+        <div class="footer-disclaimer">
+
+            <span>ⓘ</span>
+
+            <p>
+                Bijli Buddy is an independent educational
+                web application prototype. Sample statistics
+                are illustrative and are not official
+                K-Electric readings or verified outage updates.
+            </p>
+
+        </div>
+
+
+        <!-- FOOTER BOTTOM -->
+
+        <div class="footer-bottom">
+
+            <div class="footer-copyright">
+
+                <span>
+                    © <span id="footerYear">2026</span>
+                    Bijli Buddy.
+                </span>
+
+                <span>All rights reserved.</span>
+
+            </div>
+
+
+            <div class="footer-bottom-center">
+
+                Designed for smarter electricity management.
+
+            </div>
+
+
+            <!-- BACK TO TOP -->
+
+            <a href="#" class="back-to-top">
+
+                Back to Top
+
+                <span>↑</span>
+
+            </a>
+
+        </div>
+
+    </div>
+
+</footer>
+
+<!-- =====================================
+     STEP 8 - FOOTER END
+===================================== -->
+
+    <!-- JAVASCRIPT FILE -->
+
+    <script src="app.js"></script>
+
+</body>
+
+</html>

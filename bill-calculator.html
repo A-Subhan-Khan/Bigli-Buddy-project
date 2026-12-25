@@ -1,0 +1,745 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Electricity Bill Calculator | Bijli Buddy</title>
+
+    <meta name="description" content="Calculate your estimated electricity bill with Bijli Buddy. Enter your units, rate and additional charges to get a detailed estimate.">
+
+    <!-- GOOGLE FONT -->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- EXISTING CSS -->
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <!-- ==================================
+         NAVBAR
+    =================================== -->
+
+    <header class="navbar">
+
+        <div class="nav-container">
+
+            <a href="index.html" class="logo">
+
+                <div class="logo-icon">⚡</div>
+
+                <div class="logo-name">
+                    Bijli<span>Buddy</span>
+                </div>
+
+            </a>
+
+
+            <nav class="nav-menu" id="navMenu">
+
+                <a href="index.html" class="nav-link">
+                    Home
+                </a>
+
+                <a href="bill-calculator.html" class="nav-link active">
+                    Bill Calculator
+                </a>
+
+                <a href="load-shedding.html" class="nav-link">
+                    Load Shedding
+                </a>
+
+                <a href="complaints.html" class="nav-link">
+                    Complaints
+                </a>
+
+                <a href="energy-analytics.html" class="nav-link">
+                    Analytics
+                </a>
+
+                <a href="ai-assistant.html" class="nav-link">
+                    AI Assistant
+                </a>
+
+            </nav>
+
+
+            <div class="nav-actions">
+
+                <a href="index.html#services" class="get-started">
+                    Explore Services
+                    <span>↗</span>
+                </a>
+
+
+                <button class="menu-toggle"
+                    id="menuToggle"
+                    aria-label="Open menu"
+                    aria-expanded="false">
+
+                    <span></span>
+                    <span></span>
+                    <span></span>
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </header>
+
+
+    <!-- ==================================
+         BILL CALCULATOR PAGE
+    =================================== -->
+
+    <main class="bill-page">
+
+        <!-- PAGE INTRO -->
+
+        <section class="bill-page-hero">
+
+            <div class="bill-page-container">
+
+                <div class="bill-breadcrumb">
+
+                    <a href="index.html">Home</a>
+
+                    <span>/</span>
+
+                    <span>Bill Calculator</span>
+
+                </div>
+
+
+                <div class="bill-page-heading">
+
+                    <div class="bill-page-badge">
+                        <span></span>
+                        SMART BILL ESTIMATION TOOL
+                    </div>
+
+
+                    <h1>
+                        Understand Your Bill.
+                        <span>Plan Better.</span>
+                    </h1>
+
+
+                    <p>
+                        Enter your electricity consumption and
+                        applicable charges to calculate your
+                        estimated monthly electricity bill.
+                    </p>
+
+
+                    <div class="bill-heading-note">
+                        ⚡ Simple calculations. Clear bill breakdown.
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ==================================
+             CALCULATOR SECTION
+        =================================== -->
+
+        <section class="bill-calculator-section" id="calculator">
+
+            <div class="bill-page-container">
+
+
+                <div class="bill-layout">
+
+
+                    <!-- LEFT: INPUT FORM -->
+
+                    <div class="bill-form-card">
+
+                        <div class="bill-form-heading">
+
+                            <div class="bill-form-icon">
+                                ⚡
+                            </div>
+
+                            <div>
+
+                                <span>YOUR BILL DETAILS</span>
+
+                                <h2>Enter Your Information</h2>
+
+                                <p>
+                                    Fill in the details below to
+                                    calculate your estimated bill.
+                                </p>
+
+                            </div>
+
+                        </div>
+
+
+                        <!-- BILL FORM -->
+
+                        <form id="billForm" novalidate>
+
+                            <!-- MONTHLY UNITS -->
+
+                            <div class="bill-field-group">
+
+                                <label for="units">
+                                    Monthly Units Consumed
+                                    <span class="required-star">*</span>
+                                </label>
+
+                                <div class="bill-input-wrapper">
+
+                                    <input
+                                        type="number"
+                                        id="units"
+                                        name="units"
+                                        min="0"
+                                        max="100000"
+                                        step="any"
+                                        placeholder="e.g. 300"
+                                        required
+                                    >
+
+                                    <span class="input-unit">
+                                        kWh
+                                    </span>
+
+                                </div>
+
+                                <small>
+                                    Enter your consumed electricity units.
+                                    One unit equals one kWh.
+                                </small>
+
+                            </div>
+
+
+                            <!-- RATE PER UNIT -->
+
+                            <div class="bill-field-group">
+
+                                <label for="ratePerUnit">
+                                    Applicable Rate Per Unit
+                                    <span class="required-star">*</span>
+                                </label>
+
+                                <div class="bill-input-wrapper">
+
+                                    <span class="input-currency">
+                                        Rs
+                                    </span>
+
+                                    <input
+                                        type="number"
+                                        id="ratePerUnit"
+                                        name="ratePerUnit"
+                                        min="0"
+                                        max="1000000"
+                                        step="any"
+                                        placeholder="e.g. 30"
+                                        required
+                                    >
+
+                                </div>
+
+                                <small>
+                                    Enter the applicable per-unit rate
+                                    from your tariff or bill.
+                                </small>
+
+                            </div>
+
+
+                            <!-- OTHER INPUTS -->
+
+                            <div class="bill-fields-grid">
+
+
+                                <!-- FIXED CHARGES -->
+
+                                <div class="bill-field-group">
+
+                                    <label for="fixedCharges">
+                                        Fixed Charges
+                                    </label>
+
+                                    <div class="bill-input-wrapper">
+
+                                        <span class="input-currency">
+                                            Rs
+                                        </span>
+
+                                        <input
+                                            type="number"
+                                            id="fixedCharges"
+                                            min="0"
+                                            step="any"
+                                            value="0"
+                                        >
+
+                                    </div>
+
+                                    <small>
+                                        Enter applicable fixed charges.
+                                    </small>
+
+                                </div>
+
+
+                                <!-- TAX PERCENTAGE -->
+
+                                <div class="bill-field-group">
+
+                                    <label for="taxRate">
+                                        Estimated Tax
+                                    </label>
+
+                                    <div class="bill-input-wrapper">
+
+                                        <input
+                                            type="number"
+                                            id="taxRate"
+                                            min="0"
+                                            max="100"
+                                            step="any"
+                                            value="0"
+                                        >
+
+                                        <span class="input-unit">
+                                            %
+                                        </span>
+
+                                    </div>
+
+                                    <small>
+                                        Enter the percentage to estimate.
+                                    </small>
+
+                                </div>
+
+
+                                <!-- ADDITIONAL CHARGES -->
+
+                                <div class="bill-field-group full-width">
+
+                                    <label for="otherCharges">
+                                        Additional Charges
+                                    </label>
+
+                                    <div class="bill-input-wrapper">
+
+                                        <span class="input-currency">
+                                            Rs
+                                        </span>
+
+                                        <input
+                                            type="number"
+                                            id="otherCharges"
+                                            min="0"
+                                            step="any"
+                                            value="0"
+                                        >
+
+                                    </div>
+
+                                    <small>
+                                        Enter any additional charges
+                                        you want to include.
+                                    </small>
+
+                                </div>
+
+                            </div>
+
+
+                            <!-- CALCULATION NOTE -->
+
+                            <div class="bill-form-note">
+
+                                <span>ⓘ</span>
+
+                                <p>
+                                    This calculator uses a simplified
+                                    flat per-unit rate. Tax is applied
+                                    to energy and fixed charges.
+                                    Actual utility billing may use
+                                    different tariff and tax rules.
+                                </p>
+
+                            </div>
+
+
+                            <!-- ERROR MESSAGE -->
+
+                            <div class="bill-form-error"
+                                id="billFormError"
+                                role="alert"
+                                aria-live="polite">
+                            </div>
+
+
+                            <!-- BUTTONS -->
+
+                            <div class="bill-form-actions">
+
+                                <button type="submit"
+                                    class="bill-calculate-button">
+
+                                    Calculate My Bill
+
+                                    <span>↗</span>
+
+                                </button>
+
+
+                                <button type="button"
+                                    class="bill-clear-button"
+                                    id="clearBill">
+
+                                    Clear Form
+
+                                </button>
+
+                            </div>
+
+                        </form>
+
+                    </div>
+
+
+
+                    <!-- RIGHT: BILL RESULT -->
+
+                    <div class="bill-result-card"
+                        id="billResult"
+                        aria-live="polite">
+
+
+                        <!-- RESULT HEADER -->
+
+                        <div class="bill-result-header">
+
+                            <div>
+
+                                <span>
+                                    YOUR ESTIMATED BILL
+                                </span>
+
+                                <h2>Bill Summary</h2>
+
+                            </div>
+
+                            <div class="result-status-icon">
+                                ✓
+                            </div>
+
+                        </div>
+
+
+                        <!-- TOTAL BILL -->
+
+                        <div class="bill-total-box">
+
+                            <p>Estimated Total Amount</p>
+
+                            <h3 id="totalAmount">
+                                Rs 0.00
+                            </h3>
+
+                            <span id="resultMessage">
+                                Enter your details to calculate your bill.
+                            </span>
+
+                        </div>
+
+
+                        <!-- BREAKDOWN -->
+
+                        <div class="bill-breakdown">
+
+                            <h3>Bill Breakdown</h3>
+
+
+                            <div class="bill-breakdown-row">
+
+                                <span>Consumed Units</span>
+
+                                <strong id="resultUnits">—</strong>
+
+                            </div>
+
+
+                            <div class="bill-breakdown-row">
+
+                                <span>Rate Per Unit</span>
+
+                                <strong id="resultRate">—</strong>
+
+                            </div>
+
+
+                            <div class="bill-breakdown-row">
+
+                                <span>Energy Charges</span>
+
+                                <strong id="energyCharges">
+                                    Rs 0.00
+                                </strong>
+
+                            </div>
+
+
+                            <div class="bill-breakdown-row">
+
+                                <span>Fixed Charges</span>
+
+                                <strong id="resultFixedCharges">
+                                    Rs 0.00
+                                </strong>
+
+                            </div>
+
+
+                            <div class="bill-breakdown-row">
+
+                                <span>Taxable Amount</span>
+
+                                <strong id="taxableAmount">
+                                    Rs 0.00
+                                </strong>
+
+                            </div>
+
+
+                            <div class="bill-breakdown-row">
+
+                                <span>Estimated Tax</span>
+
+                                <strong id="taxAmount">
+                                    Rs 0.00
+                                </strong>
+
+                            </div>
+
+
+                            <div class="bill-breakdown-row">
+
+                                <span>Additional Charges</span>
+
+                                <strong id="resultOtherCharges">
+                                    Rs 0.00
+                                </strong>
+
+                            </div>
+
+
+                            <div class="bill-breakdown-total">
+
+                                <span>Total Estimated Bill</span>
+
+                                <strong id="breakdownTotal">
+                                    Rs 0.00
+                                </strong>
+
+                            </div>
+
+                        </div>
+
+
+                        <!-- USAGE INFORMATION -->
+
+                        <div class="bill-result-metrics">
+
+                            <div>
+
+                                <span>Average Daily Usage</span>
+
+                                <strong id="dailyAverage">
+                                    —
+                                </strong>
+
+                            </div>
+
+
+                            <div>
+
+                                <span>Estimated Calculation</span>
+
+                                <strong id="resultDate">
+                                    Not calculated
+                                </strong>
+
+                            </div>
+
+                        </div>
+
+
+                        <!-- PRINT BUTTON -->
+
+                        <button type="button"
+                            class="bill-print-button"
+                            id="printBill"
+                            disabled>
+
+                            <span>▤</span>
+
+                            Print Bill Estimate
+
+                        </button>
+
+
+                        <p class="bill-result-disclaimer">
+                            This is an estimate, not an official
+                            electricity bill or payment document.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- ==================================
+             HOW TO USE CALCULATOR
+        =================================== -->
+
+        <section class="bill-guide-section">
+
+            <div class="bill-page-container">
+
+                <div class="bill-guide-heading">
+
+                    <span>QUICK GUIDE</span>
+
+                    <h2>
+                        How To Calculate Your
+                        <span>Electricity Bill?</span>
+                    </h2>
+
+                    <p>
+                        Follow these simple steps to get your
+                        estimated electricity bill.
+                    </p>
+
+                </div>
+
+
+                <div class="bill-guide-grid">
+
+
+                    <div class="bill-guide-card">
+
+                        <div class="guide-number">01</div>
+
+                        <h3>Enter Your Units</h3>
+
+                        <p>
+                            Find the electricity units consumed
+                            from your meter or previous bill.
+                        </p>
+
+                    </div>
+
+
+                    <div class="bill-guide-card">
+
+                        <div class="guide-number">02</div>
+
+                        <h3>Enter Applicable Charges</h3>
+
+                        <p>
+                            Add the rate per unit, fixed charges
+                            and estimated tax percentage.
+                        </p>
+
+                    </div>
+
+
+                    <div class="bill-guide-card">
+
+                        <div class="guide-number">03</div>
+
+                        <h3>Calculate Your Bill</h3>
+
+                        <p>
+                            Press the calculate button to view
+                            your estimated bill breakdown.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+
+    <!-- ==================================
+         SIMPLE FOOTER
+    =================================== -->
+
+    <footer class="bill-page-footer">
+
+        <div class="bill-page-container">
+
+            <a href="index.html" class="logo">
+
+                <div class="logo-icon">⚡</div>
+
+                <div class="logo-name">
+                    Bijli<span>Buddy</span>
+                </div>
+
+            </a>
+
+            <p>
+                © <span id="billFooterYear">2026</span>
+                Bijli Buddy. Smart Electricity Companion.
+            </p>
+
+            <a href="index.html">
+                Back to Home ↗
+            </a>
+
+        </div>
+
+    </footer>
+
+
+    <!-- EXISTING NAVBAR JAVASCRIPT -->
+
+    <script src="app.js"></script>
+
+    <!-- BILL CALCULATOR JAVASCRIPT -->
+
+    <script src="bill-calculator.js"></script>
+
+</body>
+
+</html>

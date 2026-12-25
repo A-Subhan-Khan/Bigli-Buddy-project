@@ -1,0 +1,942 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Energy Analytics | Bijli Buddy</title>
+
+    <meta name="description" content="Track monthly electricity consumption, compare energy usage and calculate estimated electricity expenses with Bijli Buddy.">
+
+    <!-- GOOGLE FONT -->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- EXISTING CSS -->
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <!-- ==================================
+         NAVBAR
+    =================================== -->
+
+    <header class="navbar">
+
+        <div class="nav-container">
+
+            <a href="index.html" class="logo">
+
+                <div class="logo-icon">⚡</div>
+
+                <div class="logo-name">
+                    Bijli<span>Buddy</span>
+                </div>
+
+            </a>
+
+
+            <nav class="nav-menu" id="navMenu">
+
+                <a href="index.html" class="nav-link">
+                    Home
+                </a>
+
+                <a href="bill-calculator.html" class="nav-link">
+                    Bill Calculator
+                </a>
+
+                <a href="load-shedding.html" class="nav-link">
+                    Load Shedding
+                </a>
+
+                <a href="complaints.html" class="nav-link">
+                    Complaints
+                </a>
+
+                <a href="energy-analytics.html" class="nav-link active">
+                    Analytics
+                </a>
+
+                <a href="ai-assistant.html" class="nav-link">
+                    AI Assistant
+                </a>
+
+            </nav>
+
+
+            <div class="nav-actions">
+
+                <a href="index.html#services" class="get-started">
+                    Explore Services
+                    <span>↗</span>
+                </a>
+
+                <button class="menu-toggle"
+                    id="menuToggle"
+                    aria-label="Open menu"
+                    aria-expanded="false">
+
+                    <span></span>
+                    <span></span>
+                    <span></span>
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </header>
+
+
+    <!-- ==================================
+         ANALYTICS PAGE
+    =================================== -->
+
+    <main class="analytics-page">
+
+
+        <!-- PAGE HERO -->
+
+        <section class="analytics-hero">
+
+            <div class="analytics-container">
+
+                <div class="analytics-breadcrumb">
+
+                    <a href="index.html">Home</a>
+
+                    <span>/</span>
+
+                    <span>Energy Analytics</span>
+
+                </div>
+
+
+                <div class="analytics-hero-content">
+
+                    <div class="analytics-hero-badge">
+                        <span></span>
+                        SMART ENERGY MONITORING
+                    </div>
+
+
+                    <h1>
+                        Understand Your Usage.
+                        <span>Improve Your Decisions.</span>
+                    </h1>
+
+
+                    <p>
+                        Track monthly electricity consumption,
+                        compare usage patterns and estimate your
+                        electricity expenses with smart analytics.
+                    </p>
+
+
+                    <a href="#add-energy-record"
+                        class="analytics-hero-button">
+
+                        Add Monthly Record
+                        <span>↗</span>
+
+                    </a>
+
+                </div>
+
+
+                <!-- HERO STATS -->
+
+                <div class="analytics-hero-features">
+
+                    <div>
+                        <span>▥</span>
+                        <p>Monthly Records</p>
+                    </div>
+
+                    <div>
+                        <span>↗</span>
+                        <p>Usage Comparison</p>
+                    </div>
+
+                    <div>
+                        <span>✦</span>
+                        <p>Smart Insights</p>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- DATA NOTICE -->
+
+        <div class="analytics-container">
+
+            <div class="analytics-data-notice">
+
+                <span>ⓘ</span>
+
+                <p>
+                    <strong>Data Notice:</strong>
+                    All readings are entered by the user and
+                    saved in this browser. This dashboard is
+                    not connected to a smart electricity meter
+                    or K-Electric account.
+                </p>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- ==================================
+             ANALYTICS OVERVIEW
+        =================================== -->
+
+        <section class="analytics-overview">
+
+            <div class="analytics-container">
+
+                <div class="analytics-section-heading">
+
+                    <span>YOUR ENERGY OVERVIEW</span>
+
+                    <h2>
+                        Your Electricity.
+                        <span>In Numbers.</span>
+                    </h2>
+
+                    <p>
+                        A complete overview of your saved
+                        monthly electricity records.
+                    </p>
+
+                </div>
+
+
+                <!-- STATISTICS -->
+
+                <div class="analytics-stats-grid">
+
+
+                    <div class="analytics-stat-card">
+
+                        <div class="analytics-stat-top">
+
+                            <div class="analytics-stat-icon usage-color">
+                                ⚡
+                            </div>
+
+                            <span>TOTAL CONSUMPTION</span>
+
+                        </div>
+
+                        <h3 id="analyticsTotalUnits">
+                            0 kWh
+                        </h3>
+
+                        <p>
+                            Total units across saved records
+                        </p>
+
+                    </div>
+
+
+                    <div class="analytics-stat-card">
+
+                        <div class="analytics-stat-top">
+
+                            <div class="analytics-stat-icon average-color">
+                                ◷
+                            </div>
+
+                            <span>AVERAGE MONTHLY USAGE</span>
+
+                        </div>
+
+                        <h3 id="analyticsAverage">
+                            0 kWh
+                        </h3>
+
+                        <p>
+                            Average of recorded months
+                        </p>
+
+                    </div>
+
+
+                    <div class="analytics-stat-card">
+
+                        <div class="analytics-stat-top">
+
+                            <div class="analytics-stat-icon highest-color">
+                                ↗
+                            </div>
+
+                            <span>HIGHEST CONSUMPTION</span>
+
+                        </div>
+
+                        <h3 id="analyticsHighest">
+                            Not Available
+                        </h3>
+
+                        <p id="analyticsHighestMonth">
+                            Add records to compare
+                        </p>
+
+                    </div>
+
+
+                    <div class="analytics-stat-card">
+
+                        <div class="analytics-stat-top">
+
+                            <div class="analytics-stat-icon expense-color">
+                                Rs
+                            </div>
+
+                            <span>ESTIMATED EXPENSES</span>
+
+                        </div>
+
+                        <h3 id="analyticsExpenses">
+                            Rs 0.00
+                        </h3>
+
+                        <p>
+                            Total estimated recorded expenses
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <!-- ==================================
+                     CHART AND INSIGHTS
+                =================================== -->
+
+                <div class="analytics-main-grid">
+
+
+                    <!-- CONSUMPTION CHART -->
+
+                    <div class="analytics-chart-card">
+
+                        <div class="analytics-card-heading">
+
+                            <div>
+
+                                <span>MONTHLY PERFORMANCE</span>
+
+                                <h3>Electricity Consumption</h3>
+
+                                <p id="analyticsChartDescription">
+                                    Your monthly electricity usage
+                                    will appear here.
+                                </p>
+
+                            </div>
+
+
+                            <div class="analytics-chart-icon">
+                                ▥
+                            </div>
+
+                        </div>
+
+
+                        <!-- CHART -->
+
+                        <div class="analytics-chart-area">
+
+                            <div class="analytics-chart-grid"></div>
+
+                            <div class="analytics-bars"
+                                id="analyticsChartBars">
+
+                                <!-- JavaScript generates bars -->
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="analytics-chart-footer">
+
+                            <div class="analytics-chart-legend">
+
+                                <span></span>
+
+                                Monthly Units (kWh)
+
+                            </div>
+
+                            <span id="analyticsChartCount">
+                                0 Records
+                            </span>
+
+                        </div>
+
+                    </div>
+
+
+
+                    <!-- SMART INSIGHTS -->
+
+                    <div class="analytics-insights-card">
+
+                        <div class="analytics-insights-header">
+
+                            <div class="analytics-insights-icon">
+                                ✦
+                            </div>
+
+                            <span>SMART ENERGY INSIGHTS</span>
+
+                        </div>
+
+
+                        <h3>
+                            Understand Your
+                            Consumption Patterns.
+                        </h3>
+
+
+                        <p id="analyticsInsightText">
+                            Add your monthly electricity records
+                            to receive useful consumption insights.
+                        </p>
+
+
+                        <div class="analytics-insight-divider"></div>
+
+
+                        <div class="analytics-comparison-highlight">
+
+                            <span>MONTHLY COMPARISON</span>
+
+                            <h4 id="analyticsMonthlyChange">
+                                Waiting for records
+                            </h4>
+
+                            <p id="analyticsComparisonText">
+                                Save at least two different months
+                                to compare your electricity usage.
+                            </p>
+
+                        </div>
+
+
+                        <div class="analytics-insight-tip">
+
+                            <span>💡</span>
+
+                            <p>
+                                Regularly recording monthly units
+                                helps you identify changes in your
+                                electricity consumption.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- ==================================
+             ADD MONTHLY RECORD
+        =================================== -->
+
+        <section class="analytics-record-section"
+            id="add-energy-record">
+
+            <div class="analytics-container">
+
+
+                <div class="analytics-record-heading">
+
+                    <div>
+
+                        <span>MANAGE YOUR ENERGY DATA</span>
+
+                        <h2>
+                            Add Monthly
+                            <span>Electricity Record.</span>
+                        </h2>
+
+                        <p>
+                            Enter your monthly units and applicable
+                            per-unit rate to update your analytics.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+
+                <div class="analytics-record-layout">
+
+
+                    <!-- RECORD FORM -->
+
+                    <div class="analytics-form-card">
+
+                        <div class="analytics-form-header">
+
+                            <div class="analytics-form-icon">
+                                +
+                            </div>
+
+                            <div>
+
+                                <h3 id="analyticsFormTitle">
+                                    Add Energy Record
+                                </h3>
+
+                                <p>
+                                    One saved record per month.
+                                </p>
+
+                            </div>
+
+                        </div>
+
+
+                        <form id="analyticsForm" novalidate>
+
+
+                            <!-- MONTH -->
+
+                            <div class="analytics-field">
+
+                                <label for="recordMonth">
+                                    Select Month
+                                    <span>*</span>
+                                </label>
+
+                                <input
+                                    type="month"
+                                    id="recordMonth"
+                                    required
+                                >
+
+                            </div>
+
+
+                            <!-- UNITS -->
+
+                            <div class="analytics-field">
+
+                                <label for="recordUnits">
+                                    Electricity Units
+                                    <span>*</span>
+                                </label>
+
+                                <div class="analytics-input-wrapper">
+
+                                    <input
+                                        type="number"
+                                        id="recordUnits"
+                                        min="0.01"
+                                        max="100000"
+                                        step="any"
+                                        placeholder="e.g. 300"
+                                        required
+                                    >
+
+                                    <span>kWh</span>
+
+                                </div>
+
+                            </div>
+
+
+                            <!-- RATE -->
+
+                            <div class="analytics-field">
+
+                                <label for="recordRate">
+                                    Applicable Rate Per Unit
+                                    <span>*</span>
+                                </label>
+
+                                <div class="analytics-input-wrapper">
+
+                                    <span>Rs</span>
+
+                                    <input
+                                        type="number"
+                                        id="recordRate"
+                                        min="0.01"
+                                        max="1000000"
+                                        step="any"
+                                        placeholder="e.g. 30"
+                                        required
+                                    >
+
+                                </div>
+
+                            </div>
+
+
+                            <!-- ESTIMATED COST PREVIEW -->
+
+                            <div class="analytics-cost-preview">
+
+                                <span>Estimated Energy Cost</span>
+
+                                <strong id="analyticsCostPreview">
+                                    Rs 0.00
+                                </strong>
+
+                                <small>
+                                    Units × Rate per unit.
+                                    Other taxes and charges are excluded.
+                                </small>
+
+                            </div>
+
+
+                            <!-- FORM FEEDBACK -->
+
+                            <div class="analytics-form-feedback"
+                                id="analyticsFormFeedback"
+                                role="status"
+                                aria-live="polite">
+                            </div>
+
+
+                            <!-- BUTTONS -->
+
+                            <div class="analytics-form-buttons">
+
+                                <button type="submit"
+                                    class="analytics-save-button"
+                                    id="analyticsSaveButton">
+
+                                    Save Monthly Record
+                                    <span>↗</span>
+
+                                </button>
+
+
+                                <button type="button"
+                                    class="analytics-cancel-button"
+                                    id="analyticsCancelEdit"
+                                    hidden>
+
+                                    Cancel Edit
+
+                                </button>
+
+                            </div>
+
+                        </form>
+
+                    </div>
+
+
+
+                    <!-- RECORD INFORMATION -->
+
+                    <div class="analytics-info-card">
+
+                        <div class="analytics-info-icon">
+                            ✦
+                        </div>
+
+                        <span>HOW IT WORKS</span>
+
+                        <h3>
+                            Turn Monthly Readings Into Useful Insights.
+                        </h3>
+
+                        <p>
+                            Save your monthly electricity readings
+                            and let Bijli Buddy organize the
+                            information for easier comparison.
+                        </p>
+
+
+                        <div class="analytics-info-steps">
+
+                            <div>
+
+                                <span>01</span>
+
+                                <p>Enter your monthly electricity units.</p>
+
+                            </div>
+
+
+                            <div>
+
+                                <span>02</span>
+
+                                <p>Add your applicable rate per unit.</p>
+
+                            </div>
+
+
+                            <div>
+
+                                <span>03</span>
+
+                                <p>Explore charts and usage comparisons.</p>
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="analytics-info-note">
+
+                            <span>ⓘ</span>
+
+                            Each month can have one saved record.
+                            You can edit it whenever needed.
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- ==================================
+             MONTHLY RECORD HISTORY
+        =================================== -->
+
+        <section class="analytics-history-section">
+
+            <div class="analytics-container">
+
+
+                <div class="analytics-history-heading">
+
+                    <div>
+
+                        <span>YOUR SAVED DATA</span>
+
+                        <h2>
+                            Monthly
+                            <span>Records.</span>
+                        </h2>
+
+                        <p>
+                            Review, edit and manage your
+                            saved electricity records.
+                        </p>
+
+                    </div>
+
+
+                    <div class="analytics-history-actions">
+
+                        <button type="button"
+                            id="analyticsExport"
+                            class="analytics-export-button"
+                            disabled>
+
+                            ↓ Export CSV
+
+                        </button>
+
+
+                        <button type="button"
+                            id="analyticsClear"
+                            class="analytics-clear-button"
+                            disabled>
+
+                            Clear Records
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- TABLE WRAPPER -->
+
+                <div class="analytics-table-wrapper">
+
+                    <table class="analytics-table">
+
+                        <thead>
+
+                            <tr>
+
+                                <th>Month</th>
+
+                                <th>Units (kWh)</th>
+
+                                <th>Rate / Unit</th>
+
+                                <th>Estimated Cost</th>
+
+                                <th>Change</th>
+
+                                <th>Actions</th>
+
+                            </tr>
+
+                        </thead>
+
+
+                        <tbody id="analyticsTableBody">
+
+                            <!-- JavaScript generates records -->
+
+                        </tbody>
+
+                    </table>
+
+
+                    <!-- EMPTY STATE -->
+
+                    <div class="analytics-empty-state"
+                        id="analyticsEmptyState">
+
+                        <div>▥</div>
+
+                        <h3>No Monthly Records Yet</h3>
+
+                        <p>
+                            Add your first electricity record
+                            to start exploring your analytics.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <!-- MONTHLY COMPARISON -->
+
+                <div class="analytics-comparison-section">
+
+                    <div class="analytics-comparison-heading">
+
+                        <span>USAGE COMPARISON</span>
+
+                        <h3>Monthly Consumption Comparison</h3>
+
+                        <p>
+                            Compare each saved month with the
+                            previous recorded month.
+                        </p>
+
+                    </div>
+
+
+                    <div class="analytics-comparison-list"
+                        id="analyticsComparisonList">
+
+                        <p class="analytics-no-comparison">
+                            Save at least two monthly records
+                            to see a comparison.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <!-- DISCLAIMER -->
+
+                <div class="analytics-footer-note">
+
+                    <span>ⓘ</span>
+
+                    <p>
+                        Estimated expenses are calculated using
+                        user-entered units and rates only.
+                        They exclude other utility taxes, adjustments
+                        and charges. These figures are not official
+                        electricity bills.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+
+    <!-- ==================================
+         FOOTER
+    =================================== -->
+
+    <footer class="bill-page-footer">
+
+        <div class="bill-page-container">
+
+            <a href="index.html" class="logo">
+
+                <div class="logo-icon">⚡</div>
+
+                <div class="logo-name">
+                    Bijli<span>Buddy</span>
+                </div>
+
+            </a>
+
+            <p>
+                © <span id="analyticsFooterYear">2026</span>
+                Bijli Buddy. Smart Electricity Companion.
+            </p>
+
+            <a href="index.html">
+                Back to Home ↗
+            </a>
+
+        </div>
+
+    </footer>
+
+
+
+    <!-- EXISTING NAVBAR JAVASCRIPT -->
+
+    <script src="app.js"></script>
+
+    <!-- ANALYTICS JAVASCRIPT -->
+
+    <script src="energy-analytics.js"></script>
+
+</body>
+
+</html>

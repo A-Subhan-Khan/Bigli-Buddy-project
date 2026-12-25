@@ -1,0 +1,630 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>AI Electricity Assistant | Bijli Buddy</title>
+
+    <meta name="description"
+        content="Ask Bijli Buddy AI questions about electricity bills, energy consumption, power issues and electricity saving.">
+
+    <!-- GOOGLE FONTS -->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- EXISTING CSS -->
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <!-- ==================================
+         NAVBAR
+    =================================== -->
+
+    <header class="navbar">
+
+        <div class="nav-container">
+
+            <a href="index.html" class="logo">
+
+                <div class="logo-icon">⚡</div>
+
+                <div class="logo-name">
+                    Bijli<span>Buddy</span>
+                </div>
+
+            </a>
+
+
+            <nav class="nav-menu" id="navMenu">
+
+                <a href="index.html" class="nav-link">
+                    Home
+                </a>
+
+                <a href="bill-calculator.html" class="nav-link">
+                    Bill Calculator
+                </a>
+
+                <a href="load-shedding.html" class="nav-link">
+                    Load Shedding
+                </a>
+
+                <a href="complaints.html" class="nav-link">
+                    Complaints
+                </a>
+
+                <a href="energy-analytics.html" class="nav-link">
+                    Analytics
+                </a>
+
+                <a href="ai-assistant.html" class="nav-link active">
+                    AI Assistant
+                </a>
+
+            </nav>
+
+
+            <div class="nav-actions">
+
+                <a href="index.html#services" class="get-started">
+                    Explore Services
+                    <span>↗</span>
+                </a>
+
+                <button class="menu-toggle"
+                    id="menuToggle"
+                    aria-label="Open menu"
+                    aria-expanded="false">
+
+                    <span></span>
+                    <span></span>
+                    <span></span>
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </header>
+
+
+    <!-- ==================================
+         AI ASSISTANT PAGE
+    =================================== -->
+
+    <main class="real-ai-page">
+
+
+        <!-- HERO SECTION -->
+
+        <section class="real-ai-hero">
+
+            <div class="real-ai-container">
+
+                <div class="real-ai-breadcrumb">
+
+                    <a href="index.html">Home</a>
+
+                    <span>/</span>
+
+                    <span>AI Assistant</span>
+
+                </div>
+
+
+                <div class="real-ai-hero-content">
+
+                    <div class="real-ai-hero-badge">
+                        <span></span>
+                        INTELLIGENT ELECTRICITY ASSISTANT
+                    </div>
+
+
+                    <h1>
+                        Ask Anything About
+                        <span>Electricity.</span>
+                    </h1>
+
+
+                    <p>
+                        Understand your electricity bills,
+                        explore energy consumption, learn about
+                        power issues and get practical guidance
+                        with Bijli Buddy.
+                    </p>
+
+
+                    <div class="real-ai-hero-points">
+
+                        <span>✦ Smart Guidance</span>
+
+                        <span>⚡ Energy Knowledge</span>
+
+                        <span>◷ Instant Responses</span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- PRIVACY NOTICE -->
+
+        <div class="real-ai-container">
+
+            <div class="real-ai-privacy-notice">
+
+                <span>ⓘ</span>
+
+                <p>
+                    Do not enter passwords, account numbers,
+                    phone numbers, meter identifiers or other
+                    private information. When live AI is enabled,
+                    your question is sent to the configured AI provider.
+                </p>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- ==================================
+             AI CHAT WORKSPACE
+        =================================== -->
+
+        <section class="real-ai-workspace">
+
+            <div class="real-ai-container">
+
+                <div class="real-ai-layout">
+
+
+                    <!-- LEFT: AI INFORMATION -->
+
+                    <aside class="real-ai-sidebar">
+
+                        <div class="real-ai-sidebar-card">
+
+
+                            <div class="real-ai-avatar">
+                                ✦
+                            </div>
+
+
+                            <span class="sidebar-label">
+                                YOUR SMART ASSISTANT
+                            </span>
+
+
+                            <h2>
+                                Meet Your
+                                <span>Bijli Buddy.</span>
+                            </h2>
+
+
+                            <p>
+                                Ask electricity-related questions
+                                and explore useful guidance through
+                                one simple conversation.
+                            </p>
+
+
+                            <div class="real-ai-capabilities">
+
+                                <div>
+                                    <span>⚡</span>
+
+                                    <div>
+                                        <h4>Bill Understanding</h4>
+                                        <p>Units and billing concepts</p>
+                                    </div>
+                                </div>
+
+
+                                <div>
+                                    <span>▥</span>
+
+                                    <div>
+                                        <h4>Energy Analytics</h4>
+                                        <p>Consumption and comparisons</p>
+                                    </div>
+                                </div>
+
+
+                                <div>
+                                    <span>⌖</span>
+
+                                    <div>
+                                        <h4>Power Information</h4>
+                                        <p>Outage and voltage guidance</p>
+                                    </div>
+                                </div>
+
+
+                                <div>
+                                    <span>✦</span>
+
+                                    <div>
+                                        <h4>Saving Suggestions</h4>
+                                        <p>Practical electricity tips</p>
+                                    </div>
+                                </div>
+
+                            </div>
+
+
+                            <div class="real-ai-sidebar-note">
+
+                                <span>ⓘ</span>
+
+                                <p>
+                                    AI answers can contain errors.
+                                    Verify important billing and
+                                    electricity information through
+                                    official sources.
+                                </p>
+
+                            </div>
+
+                        </div>
+
+
+                        <!-- QUICK LINKS -->
+
+                        <div class="real-ai-quick-links">
+
+                            <h3>Explore Our Tools</h3>
+
+                            <a href="bill-calculator.html">
+                                Bill Calculator <span>↗</span>
+                            </a>
+
+                            <a href="energy-analytics.html">
+                                Energy Analytics <span>↗</span>
+                            </a>
+
+                            <a href="saving-tips.html">
+                                Saving Guide <span>↗</span>
+                            </a>
+
+                            <a href="complaints.html">
+                                Complaint Center <span>↗</span>
+                            </a>
+
+                        </div>
+
+                    </aside>
+
+
+
+                    <!-- RIGHT: CHAT APPLICATION -->
+
+                    <div class="real-ai-chat-card">
+
+
+                        <!-- CHAT HEADER -->
+
+                        <div class="real-ai-chat-header">
+
+                            <div class="real-ai-chat-brand">
+
+                                <div class="real-ai-chat-logo">
+                                    ⚡
+                                </div>
+
+                                <div>
+
+                                    <h3>Bijli Buddy AI</h3>
+
+                                    <p>
+                                        Electricity Knowledge Assistant
+                                    </p>
+
+                                </div>
+
+                            </div>
+
+
+                            <div class="real-ai-mode">
+
+                                <span id="aiConnectionDot"></span>
+
+                                <span id="aiConnectionStatus">
+                                    Demo Mode
+                                </span>
+
+                            </div>
+
+                        </div>
+
+
+
+                        <!-- CONVERSATION AREA -->
+
+                        <div class="real-ai-messages"
+                            id="realAiMessages"
+                            aria-live="polite"
+                            aria-label="AI conversation">
+
+
+                            <!-- WELCOME MESSAGE -->
+
+                            <div class="real-ai-welcome">
+
+                                <div class="welcome-ai-icon">
+                                    ✦
+                                </div>
+
+                                <span>WELCOME TO BIJLI BUDDY</span>
+
+                                <h2>
+                                    How Can I
+                                    <span>Help You Today?</span>
+                                </h2>
+
+                                <p>
+                                    Type your electricity question below
+                                    or choose one of the suggested topics.
+                                </p>
+
+                            </div>
+
+                        </div>
+
+
+
+                        <!-- SUGGESTED QUESTIONS -->
+
+                        <div class="real-ai-suggestions">
+
+                            <span>TRY THESE QUESTIONS</span>
+
+                            <div class="real-ai-suggestion-list">
+
+                                <button type="button"
+                                    class="real-ai-suggestion"
+                                    data-prompt="Explain how electricity units are calculated.">
+
+                                    What is one electricity unit?
+
+                                </button>
+
+
+                                <button type="button"
+                                    class="real-ai-suggestion"
+                                    data-prompt="How can I understand the different parts of an electricity bill?">
+
+                                    Explain my electricity bill
+
+                                </button>
+
+
+                                <button type="button"
+                                    class="real-ai-suggestion"
+                                    data-prompt="Give me practical ways to manage electricity consumption at home.">
+
+                                    How can I save electricity?
+
+                                </button>
+
+
+                                <button type="button"
+                                    class="real-ai-suggestion"
+                                    data-prompt="What should I do if I experience low voltage at home?">
+
+                                    What is low voltage?
+
+                                </button>
+
+
+                                <button type="button"
+                                    class="real-ai-suggestion"
+                                    data-prompt="Explain how solar panels generate electricity.">
+
+                                    Explain solar energy
+
+                                </button>
+
+                            </div>
+
+                        </div>
+
+
+
+                        <!-- CHAT INPUT -->
+
+                        <form class="real-ai-chat-form"
+                            id="realAiChatForm">
+
+                            <textarea
+                                id="realAiInput"
+                                rows="1"
+                                maxlength="1200"
+                                placeholder="Ask your electricity question..."
+                                aria-label="Write your question"
+                                required
+                            ></textarea>
+
+
+                            <div class="real-ai-input-bottom">
+
+                                <span>
+                                    Press Enter to send · Shift + Enter for a new line
+                                </span>
+
+
+                                <button type="submit"
+                                    id="realAiSendButton"
+                                    aria-label="Send message">
+
+                                    <span>➤</span>
+
+                                </button>
+
+                            </div>
+
+                        </form>
+
+
+
+                        <!-- CHAT FOOTER -->
+
+                        <div class="real-ai-chat-footer">
+
+                            <button type="button"
+                                id="realAiClearChat">
+
+                                Clear Conversation
+
+                            </button>
+
+                            <span>
+                                <span class="footer-ai-dot"></span>
+                                Bijli Buddy Assistant
+                            </span>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- ==================================
+             HOW AI HELPS
+        =================================== -->
+
+        <section class="real-ai-features">
+
+            <div class="real-ai-container">
+
+                <div class="real-ai-feature-heading">
+
+                    <span>SMARTER ELECTRICITY KNOWLEDGE</span>
+
+                    <h2>
+                        One Assistant.
+                        <span>Multiple Possibilities.</span>
+                    </h2>
+
+                </div>
+
+
+                <div class="real-ai-feature-grid">
+
+
+                    <div class="real-ai-feature-card">
+
+                        <span>⚡</span>
+
+                        <h3>Understand Electricity</h3>
+
+                        <p>
+                            Learn about units, kilowatt-hours,
+                            consumption and billing concepts.
+                        </p>
+
+                    </div>
+
+
+                    <div class="real-ai-feature-card">
+
+                        <span>▥</span>
+
+                        <h3>Explore Your Usage</h3>
+
+                        <p>
+                            Understand how monthly consumption
+                            and electricity expenses are calculated.
+                        </p>
+
+                    </div>
+
+
+                    <div class="real-ai-feature-card">
+
+                        <span>💡</span>
+
+                        <h3>Discover Saving Ideas</h3>
+
+                        <p>
+                            Explore practical habits for using
+                            household appliances efficiently.
+                        </p>
+
+                    </div>
+
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+
+    <!-- FOOTER -->
+
+    <footer class="bill-page-footer">
+
+        <div class="bill-page-container">
+
+            <a href="index.html" class="logo">
+
+                <div class="logo-icon">⚡</div>
+
+                <div class="logo-name">
+                    Bijli<span>Buddy</span>
+                </div>
+
+            </a>
+
+            <p>
+                © <span id="realAiFooterYear">2026</span>
+                Bijli Buddy. Smart Electricity Companion.
+            </p>
+
+            <a href="index.html">
+                Back to Home ↗
+            </a>
+
+        </div>
+
+    </footer>
+
+
+    <!-- EXISTING NAVBAR JAVASCRIPT -->
+
+    <script src="app.js"></script>
+
+    <!-- AI ASSISTANT JAVASCRIPT -->
+
+    <script src="ai-assistant.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,834 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Load Shedding Tracker | Bijli Buddy</title>
+
+    <meta name="description" content="Explore Karachi electricity outage information and submit community power issue reports using Bijli Buddy.">
+
+    <!-- GOOGLE FONT -->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- EXISTING CSS -->
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <!-- ==================================
+         NAVBAR
+    =================================== -->
+
+    <header class="navbar">
+
+        <div class="nav-container">
+
+            <a href="index.html" class="logo">
+
+                <div class="logo-icon">⚡</div>
+
+                <div class="logo-name">
+                    Bijli<span>Buddy</span>
+                </div>
+
+            </a>
+
+
+            <nav class="nav-menu" id="navMenu">
+
+                <a href="index.html" class="nav-link">
+                    Home
+                </a>
+
+                <a href="bill-calculator.html" class="nav-link">
+                    Bill Calculator
+                </a>
+
+                <a href="load-shedding.html" class="nav-link active">
+                    Load Shedding
+                </a>
+
+                <a href="complaints.html" class="nav-link">
+                    Complaints
+                </a>
+
+                <a href="energy-analytics.html" class="nav-link">
+                    Analytics
+                </a>
+
+                <a href="ai-assistant.html" class="nav-link">
+                    AI Assistant
+                </a>
+
+            </nav>
+
+
+            <div class="nav-actions">
+
+                <a href="index.html#services" class="get-started">
+                    Explore Services
+                    <span>↗</span>
+                </a>
+
+                <button class="menu-toggle"
+                    id="menuToggle"
+                    aria-label="Open menu"
+                    aria-expanded="false">
+
+                    <span></span>
+                    <span></span>
+                    <span></span>
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </header>
+
+
+    <!-- ==================================
+         LOAD SHEDDING PAGE
+    =================================== -->
+
+    <main class="outage-page">
+
+
+        <!-- PAGE HERO -->
+
+        <section class="outage-hero">
+
+            <div class="outage-container">
+
+                <div class="outage-breadcrumb">
+
+                    <a href="index.html">Home</a>
+
+                    <span>/</span>
+
+                    <span>Load Shedding Tracker</span>
+
+                </div>
+
+
+                <div class="outage-hero-content">
+
+                    <div class="outage-hero-badge">
+                        <span></span>
+                        SMART POWER INFORMATION
+                    </div>
+
+                    <h1>
+                        Stay Informed.
+                        <span>Stay Prepared.</span>
+                    </h1>
+
+                    <p>
+                        Select your Karachi area, explore community
+                        power issue reports and share information
+                        about electricity outages.
+                    </p>
+
+                    <a href="#area-tracker" class="outage-hero-button">
+                        Check Your Area
+                        <span>↓</span>
+                    </a>
+
+                </div>
+
+
+                <!-- HERO INFO CARDS -->
+
+                <div class="outage-hero-stats">
+
+                    <div class="outage-hero-stat">
+
+                        <span class="hero-stat-icon">⌖</span>
+
+                        <div>
+                            <h3>Area Based</h3>
+                            <p>Choose your location</p>
+                        </div>
+
+                    </div>
+
+
+                    <div class="outage-hero-stat">
+
+                        <span class="hero-stat-icon">⚡</span>
+
+                        <div>
+                            <h3>Community Reports</h3>
+                            <p>Share local power issues</p>
+                        </div>
+
+                    </div>
+
+
+                    <div class="outage-hero-stat">
+
+                        <span class="hero-stat-icon">◷</span>
+
+                        <div>
+                            <h3>Recent Updates</h3>
+                            <p>View saved reports</p>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- IMPORTANT DATA NOTICE -->
+
+        <div class="outage-container">
+
+            <div class="outage-data-notice">
+
+                <span class="notice-icon">ⓘ</span>
+
+                <p>
+                    <strong>Data Notice:</strong>
+                    This prototype is not connected to K-Electric's
+                    live outage system. Area reports are submitted
+                    by users, are not officially verified and are
+                    saved only in this browser.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <!-- ==================================
+             TRACKER DASHBOARD
+        =================================== -->
+
+        <section class="outage-dashboard-section"
+            id="area-tracker">
+
+            <div class="outage-container">
+
+                <!-- SECTION HEADING -->
+
+                <div class="outage-section-heading">
+
+                    <span>AREA POWER TRACKER</span>
+
+                    <h2>
+                        Check Your
+                        <span>Area Status.</span>
+                    </h2>
+
+                    <p>
+                        Select your area to view community-submitted
+                        electricity reports.
+                    </p>
+
+                </div>
+
+
+                <!-- DASHBOARD GRID -->
+
+                <div class="outage-dashboard-grid">
+
+
+                    <!-- LEFT COLUMN -->
+
+                    <div class="outage-main-column">
+
+
+                        <!-- AREA SELECTOR -->
+
+                        <div class="outage-card area-search-card">
+
+                            <div class="outage-card-heading">
+
+                                <div class="outage-card-icon">
+                                    ⌖
+                                </div>
+
+                                <div>
+                                    <span>LOCATION SEARCH</span>
+                                    <h3>Find Your Area</h3>
+                                </div>
+
+                            </div>
+
+
+                            <form id="areaCheckForm">
+
+                                <label for="areaSelect">
+                                    Select Karachi Area
+                                </label>
+
+                                <select id="areaSelect" required>
+
+                                    <option value="">
+                                        Choose your area
+                                    </option>
+
+                                    <option value="Gulshan-e-Iqbal">
+                                        Gulshan-e-Iqbal
+                                    </option>
+
+                                    <option value="North Nazimabad">
+                                        North Nazimabad
+                                    </option>
+
+                                    <option value="Federal B Area">
+                                        Federal B Area
+                                    </option>
+
+                                    <option value="Gulistan-e-Jauhar">
+                                        Gulistan-e-Jauhar
+                                    </option>
+
+                                    <option value="Saddar">
+                                        Saddar
+                                    </option>
+
+                                    <option value="DHA">
+                                        DHA
+                                    </option>
+
+                                    <option value="Malir">
+                                        Malir
+                                    </option>
+
+                                    <option value="Korangi">
+                                        Korangi
+                                    </option>
+
+                                    <option value="Nazimabad">
+                                        Nazimabad
+                                    </option>
+
+                                    <option value="Orangi Town">
+                                        Orangi Town
+                                    </option>
+
+                                    <option value="Landhi">
+                                        Landhi
+                                    </option>
+
+                                    <option value="Shah Faisal Colony">
+                                        Shah Faisal Colony
+                                    </option>
+
+                                    <option value="PECHS">
+                                        PECHS
+                                    </option>
+
+                                </select>
+
+
+                                <button type="submit"
+                                    class="area-check-button">
+
+                                    Check Area Information
+                                    <span>↗</span>
+
+                                </button>
+
+                            </form>
+
+                            <p class="area-search-help">
+                                Area information is based on
+                                reports submitted through this demo.
+                            </p>
+
+                        </div>
+
+
+                        <!-- SELECTED AREA STATUS -->
+
+                        <div class="outage-card area-status-card"
+                            id="areaStatusPanel"
+                            aria-live="polite">
+
+                            <div class="outage-card-heading">
+
+                                <div class="outage-card-icon status-icon">
+                                    ⚡
+                                </div>
+
+                                <div>
+                                    <span>COMMUNITY STATUS</span>
+                                    <h3 id="areaStatusArea">
+                                        Area Status
+                                    </h3>
+                                </div>
+
+                            </div>
+
+
+                            <div class="area-status-content">
+
+                                <span class="area-status-badge status-unknown"
+                                    id="areaStatusBadge">
+
+                                    Not Checked
+
+                                </span>
+
+
+                                <h3 id="areaStatusTitle">
+                                    Select an area to begin
+                                </h3>
+
+
+                                <p id="areaStatusDescription">
+                                    Choose your Karachi area above
+                                    to see whether any community
+                                    reports have been submitted.
+                                </p>
+
+                            </div>
+
+
+                            <div class="area-status-details">
+
+                                <div>
+
+                                    <span>Community Reports</span>
+
+                                    <strong id="areaReportCount">
+                                        0
+                                    </strong>
+
+                                </div>
+
+
+                                <div>
+
+                                    <span>Latest Update</span>
+
+                                    <strong id="areaLastUpdate">
+                                        Not available
+                                    </strong>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+
+                        <!-- OFFICIAL SCHEDULE NOTICE -->
+
+                        <div class="outage-card official-info-card">
+
+                            <div class="official-info-icon">
+                                ◷
+                            </div>
+
+                            <div>
+
+                                <span>OFFICIAL SCHEDULE</span>
+
+                                <h3>Verified Schedule Unavailable</h3>
+
+                                <p>
+                                    An official K-Electric schedule
+                                    is not connected to this prototype.
+                                    Please confirm any outage timing
+                                    through your electricity provider.
+                                </p>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+
+                    <!-- RIGHT COLUMN -->
+
+                    <div class="outage-side-column">
+
+
+                        <!-- REPORT POWER ISSUE -->
+
+                        <div class="outage-card report-outage-card">
+
+                            <div class="outage-card-heading">
+
+                                <div class="outage-card-icon report-icon">
+                                    ✎
+                                </div>
+
+                                <div>
+                                    <span>COMMUNITY CONTRIBUTION</span>
+                                    <h3>Report Power Issue</h3>
+                                </div>
+
+                            </div>
+
+
+                            <p class="report-intro">
+                                Share a power-related issue in
+                                your area to inform other visitors.
+                            </p>
+
+
+                            <form id="outageReportForm">
+
+
+                                <div class="outage-form-group">
+
+                                    <label for="reportAreaSelect">
+                                        Your Area
+                                    </label>
+
+                                    <select id="reportAreaSelect" required>
+
+                                        <option value="">
+                                            Select your area
+                                        </option>
+
+                                        <option value="Gulshan-e-Iqbal">
+                                            Gulshan-e-Iqbal
+                                        </option>
+
+                                        <option value="North Nazimabad">
+                                            North Nazimabad
+                                        </option>
+
+                                        <option value="Federal B Area">
+                                            Federal B Area
+                                        </option>
+
+                                        <option value="Gulistan-e-Jauhar">
+                                            Gulistan-e-Jauhar
+                                        </option>
+
+                                        <option value="Saddar">
+                                            Saddar
+                                        </option>
+
+                                        <option value="DHA">
+                                            DHA
+                                        </option>
+
+                                        <option value="Malir">
+                                            Malir
+                                        </option>
+
+                                        <option value="Korangi">
+                                            Korangi
+                                        </option>
+
+                                        <option value="Nazimabad">
+                                            Nazimabad
+                                        </option>
+
+                                        <option value="Orangi Town">
+                                            Orangi Town
+                                        </option>
+
+                                        <option value="Landhi">
+                                            Landhi
+                                        </option>
+
+                                        <option value="Shah Faisal Colony">
+                                            Shah Faisal Colony
+                                        </option>
+
+                                        <option value="PECHS">
+                                            PECHS
+                                        </option>
+
+                                    </select>
+
+                                </div>
+
+
+                                <div class="outage-form-group">
+
+                                    <label for="reportType">
+                                        Type of Issue
+                                    </label>
+
+                                    <select id="reportType" required>
+
+                                        <option value="">
+                                            Select issue type
+                                        </option>
+
+                                        <option value="outage">
+                                            Electricity Outage
+                                        </option>
+
+                                        <option value="restored">
+                                            Electricity Restored
+                                        </option>
+
+                                        <option value="voltage">
+                                            Voltage Issue
+                                        </option>
+
+                                    </select>
+
+                                </div>
+
+
+                                <div class="outage-form-group">
+
+                                    <label for="reportDetails">
+                                        Additional Details
+                                        <span>(Optional)</span>
+                                    </label>
+
+                                    <textarea
+                                        id="reportDetails"
+                                        rows="4"
+                                        maxlength="300"
+                                        placeholder="Describe the electricity issue..."
+                                    ></textarea>
+
+                                    <small>
+                                        Maximum 300 characters.
+                                    </small>
+
+                                </div>
+
+
+                                <div class="report-form-feedback"
+                                    id="reportFeedback"
+                                    role="status"
+                                    aria-live="polite">
+                                </div>
+
+
+                                <button type="submit"
+                                    class="submit-outage-report">
+
+                                    Submit Community Report
+                                    <span>↗</span>
+
+                                </button>
+
+                            </form>
+
+
+                            <p class="report-private-note">
+                                Reports are stored locally in this
+                                browser and are not sent to K-Electric.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- ==================================
+                     RECENT COMMUNITY REPORTS
+                =================================== -->
+
+                <div class="recent-outage-section">
+
+                    <div class="recent-outage-heading">
+
+                        <div>
+
+                            <span>COMMUNITY ACTIVITY</span>
+
+                            <h2>
+                                Recent Power
+                                <span>Reports.</span>
+                            </h2>
+
+                            <p>
+                                View the latest reports submitted
+                                by users on this browser.
+                            </p>
+
+                        </div>
+
+
+                        <div class="recent-report-actions">
+
+                            <select id="reportsFilter"
+                                aria-label="Filter reports by area">
+
+                                <option value="all">
+                                    All Areas
+                                </option>
+
+                                <option value="Gulshan-e-Iqbal">
+                                    Gulshan-e-Iqbal
+                                </option>
+
+                                <option value="North Nazimabad">
+                                    North Nazimabad
+                                </option>
+
+                                <option value="Federal B Area">
+                                    Federal B Area
+                                </option>
+
+                                <option value="Gulistan-e-Jauhar">
+                                    Gulistan-e-Jauhar
+                                </option>
+
+                                <option value="Saddar">
+                                    Saddar
+                                </option>
+
+                                <option value="DHA">
+                                    DHA
+                                </option>
+
+                                <option value="Malir">
+                                    Malir
+                                </option>
+
+                                <option value="Korangi">
+                                    Korangi
+                                </option>
+
+                                <option value="Nazimabad">
+                                    Nazimabad
+                                </option>
+
+                                <option value="Orangi Town">
+                                    Orangi Town
+                                </option>
+
+                                <option value="Landhi">
+                                    Landhi
+                                </option>
+
+                                <option value="Shah Faisal Colony">
+                                    Shah Faisal Colony
+                                </option>
+
+                                <option value="PECHS">
+                                    PECHS
+                                </option>
+
+                            </select>
+
+
+                            <button type="button"
+                                id="clearReports"
+                                class="clear-reports-button">
+
+                                Clear My Reports
+
+                            </button>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- REPORT LIST -->
+
+                    <div class="community-reports-list"
+                        id="communityReportsList"
+                        aria-live="polite">
+
+                        <div class="reports-empty-state">
+
+                            <div>⚡</div>
+
+                            <h3>No Community Reports Yet</h3>
+
+                            <p>
+                                Submitted reports will appear here.
+                                Be the first to share an update.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- FINAL REMINDER -->
+
+                <div class="outage-final-note">
+
+                    <span>ⓘ</span>
+
+                    <p>
+                        Community reports are user-submitted
+                        observations, not verified electricity
+                        service updates. Do not treat them as
+                        official outage confirmation.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- ==================================
+         FOOTER
+    =================================== -->
+
+    <footer class="bill-page-footer">
+
+        <div class="bill-page-container">
+
+            <a href="index.html" class="logo">
+
+                <div class="logo-icon">⚡</div>
+
+                <div class="logo-name">
+                    Bijli<span>Buddy</span>
+                </div>
+
+            </a>
+
+            <p>
+                © <span id="outageFooterYear">2026</span>
+                Bijli Buddy. Smart Electricity Companion.
+            </p>
+
+            <a href="index.html">
+                Back to Home ↗
+            </a>
+
+        </div>
+
+    </footer>
+
+
+    <!-- EXISTING NAVBAR JAVASCRIPT -->
+
+    <script src="app.js"></script>
+
+    <!-- LOAD SHEDDING JAVASCRIPT -->
+
+    <script src="load-shedding.js"></script>
+
+</body>
+
+</html>
